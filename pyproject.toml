@@ -1,7 +1,7 @@
 [project]
 name = "cushion-revived"
 version = "0.1.0"
-description = "Add your description here"
+description = ""
 readme = "README.md"
 authors = [
     { name = "4tubborn", email = "highocean106@gmail.com" }
@@ -11,8 +11,8 @@ dependencies = [
     "beet>=0.121.2",
 ]
 
-[project.scripts]
-cushion-revived = "cushion_revived:main"
+[tool.uv]
+package = false
 
 [build-system]
 requires = ["uv_build>=0.12.10,<0.13.0"]
