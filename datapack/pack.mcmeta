@@ -1,19 +1,22 @@
 {
     "pack": {
         "description": "",
-        "min_format": 94,
-        "max_format": 114514,
-        "pack_format": 94,
-        "supported_formats": [48,114514]
+        "min_format": 48,
+        "max_format":107,
+        "pack_format":48,
+        "supported_formats": [48,107]
     },
     "overlays": {
         "entries": [
-            {
-              "directory": "s_since_26.3",
-              "formats": [121,114514],
-              "min_format": 121,
-              "max_format": 114514
-            }
+          {
+            "directory": "s_since_26.2",
+            "formats": {
+              "min_inclusive":107,
+              "max_inclusive":107
+            },
+            "min_format": 107,
+            "max_format": 107
+          }
         ]
     }
 }

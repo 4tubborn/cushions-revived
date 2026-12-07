@@ -8,6 +8,10 @@
             }
         }
     },
+    "modifier": {
+        "function": "set_item",
+        "item": "bat_spawn_egg"
+    },
     "on_pass": {
         "function": "set_item",
         "item": "bat_spawn_egg"

@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        "light": {
+            "trigger": "lightning_strike",
+            "conditions": {
+                "bystander": {
+                    "entity_type": "item_display",
+                    "entity_tags": {"all_of": ["cushion.cushion"]}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "cushion:lightning_strike"
+    }
+}

@@ -2,8 +2,6 @@
     "condition": "entity_properties",
     "entity": "this",
     "predicate": {
-        "passenger": {
-            "type": "player"
-        }
+        "passenger": {}
     }
 }

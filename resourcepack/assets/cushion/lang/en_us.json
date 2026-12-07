@@ -1,0 +1,8 @@
+{
+    "options.cushion.title": "Cushions Revived Config",
+    "options.cushion.reset": "[Reset]",
+    "options.cushion.simple_support_detect": "[Simple Support Detection]: %s",
+    "options.cushion.simple_support_detect.tooltip": "Improves performance at the cost of accuracy for non-full-cube shapes.",
+    "options.cushion.fuel": "[Fuel Functionality]: %s",
+    "options.cushion.fuel.tooltip": "Allows cushions to be used as furnace fuel, with a slight performance overhead when opening and closing containers."
+}

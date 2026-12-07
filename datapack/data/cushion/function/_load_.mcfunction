@@ -2,7 +2,7 @@
 scoreboard objectives add cushion.timer dummy
 scoreboard objectives add cushion.tmp dummy
 scoreboard objectives add cushion.config dummy
-scoreboard players set #global cushion.timer 0
+#scoreboard players set #global cushion.timer 0
 scoreboard players set #100 cushion.tmp 100
 scoreboard players set #64 cushion.tmp 64
 

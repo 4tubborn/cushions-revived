@@ -8,6 +8,10 @@
             }
         }
     },
+    "modifier": {
+        "function": "set_item",
+        "item": "scaffolding"
+    },
     "on_pass": {
         "function": "set_item",
         "item": "scaffolding"

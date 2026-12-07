@@ -1,0 +1,8 @@
+{
+    "options.cushion.title": "Cushions Revived配置",
+    "options.cushion.reset": "[重置]",
+    "options.cushion.simple_support_detect": "[简易支撑检测]：%s",
+    "options.cushion.simple_support_detect.tooltip": "提高性能，但会降低对非完整方块碰撞箱的检测精度。",
+    "options.cushion.fuel": "[燃料功能]：%s",
+    "options.cushion.fuel.tooltip": "允许坐垫用作熔炉燃料，但会在打开或关闭容器时产生轻微的瞬时性能开销。"
+}

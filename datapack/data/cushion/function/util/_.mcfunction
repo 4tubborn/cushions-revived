@@ -3,7 +3,7 @@ execute positioned ~ ~-0.015625 ~ if function cushion:util/default run return 1
 scoreboard players remove #y bs.ctx 10000000
 scoreboard players remove #j bs.ctx 10000000
 
-tellraw @a [{text:"AABB: "},{text:"min=("},{score:{name:"#x",objective:"bs.ctx"}},{text:", "},{score:{name:"#y",objective:"bs.ctx"}},{text:", "},{score:{name:"#z",objective:"bs.ctx"}},{text:") max=("},{score:{name:"#i",objective:"bs.ctx"}},{text:", "},{score:{name:"#j",objective:"bs.ctx"}},{text:", "},{score:{name:"#k",objective:"bs.ctx"}},{text:")"}]
+#tellraw @a [{text:"AABB: "},{text:"min=("},{score:{name:"#x",objective:"bs.ctx"}},{text:", "},{score:{name:"#y",objective:"bs.ctx"}},{text:", "},{score:{name:"#z",objective:"bs.ctx"}},{text:") max=("},{score:{name:"#i",objective:"bs.ctx"}},{text:", "},{score:{name:"#j",objective:"bs.ctx"}},{text:", "},{score:{name:"#k",objective:"bs.ctx"}},{text:")"}]
 return run function cushion:util/default
 
 #execute at @s run function bs.hitbox:utils/get_entity_size

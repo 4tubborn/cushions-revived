@@ -1,6 +1,6 @@
 advancement revoke @s only cushion:place
 
-say place
+#say place
 
 scoreboard players set #allow cushion.timer 1
 

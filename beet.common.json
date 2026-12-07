@@ -1,0 +1,27 @@
+{
+  "author": "4tubborn",
+  "description": "Backport cushions.",
+  "data_pack": {
+    "zipped": false,
+    "load": ["datapack"]
+  },
+  "resource_pack": {
+    "zipped": false,
+    "load": ["resourcepack"]
+  },
+  "pipeline": [
+    "beet.contrib.render",
+    "scripts",
+    "beet.contrib.minify_function",
+    "beet.contrib.minify_json"
+  ],
+  "meta": {
+    "version": "v0.2.0",
+    "render": {
+      "data_pack": {
+        "functions": ["*"]
+      }
+    }
+  },
+  "output": "build"
+}

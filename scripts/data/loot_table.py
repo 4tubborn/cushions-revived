@@ -1,9 +1,10 @@
-
 from beet import Context, LootTable
-
 from scripts import COLORS
+import json
 
-def beet_default(ctx: Context):
+def beet_default(ctx: Context, version: str):
+    legacy = True if version == "1.21.2-1.21.4" else False
+
     for color in COLORS:
         name = f"{color}_cushion"
         display_name = name.replace("_", " ").title()
@@ -12,6 +13,9 @@ def beet_default(ctx: Context):
             "translate": f"item.minecraft.{name}",
             "fallback": display_name,
         }
+
+        if legacy:
+            item_name = json.dumps(item_name)
 
         ctx.data.loot_tables[f"cushion:{name}"] = LootTable({
             "pools": [{

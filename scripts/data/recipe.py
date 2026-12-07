@@ -1,8 +1,11 @@
 from beet import Context, Recipe
 from scripts import COLORS
 
+print("recipe.py imported")
+
 def beet_default(ctx: Context):
     for color in COLORS:
+        # get result from loot table
         loot = ctx.data.loot_tables[f"cushion:{color}_cushion"]
         entry = loot.data["pools"][0]["entries"][0]
         components = entry["functions"][0]["components"]

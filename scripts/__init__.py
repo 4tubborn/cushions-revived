@@ -13,9 +13,14 @@ from .data.function import container
 from .assets import models
 
 def beet_default(ctx: Context):
+
+    version = ctx.meta["version"]
     # data
-    loot_table.beet_default(ctx)
+    loot_table.beet_default(ctx, version)
     recipe.beet_default(ctx)
     container.beet_default(ctx)
     # assets
     models.beet_default(ctx)
+
+    if version == "1.21.2-1.21.4":
+        del ctx.data.overlays["s_since_26.2"]
