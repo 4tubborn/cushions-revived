@@ -2,23 +2,9 @@
   "pipeline": [
     {
       "extend": ["beet.common.json"],
-      "output": "build/1.21.2-1.21.4",
-      "data_pack": {
-        "zipped": true,
-        "name": "Cushion Revived 1.21.2-1.21.4"
-      },
-      "resource_pack": {
-        "zipped": true,
-        "name": "Cushion Revived RP 1.21.2-1.21.4"
-      },
-      "meta": {
-        "version": "1.21.2-1.21.4"
-      }
-    },
-    {
-      "extend": ["beet.common.json"],
       "output": "build/1.21.5+",
       "data_pack": {
+        "zipped": false,
         "name": "Cushion Revived 1.21.5+"
       },
       "resource_pack": {
@@ -33,3 +19,4 @@
     }
   ]
 }
+
