@@ -54,7 +54,7 @@ This data pack requires the following dependency:
 
 ### Data Packs
 
-- [Bookshelf Raycast](https://modrinth.com/project/6iAWaxms)
+- [Bookshelf View](https://modrinth.com/project/rkt9Av0Z)
 
 Make sure to install all required dependencies before using this data pack.
 

@@ -4,6 +4,9 @@ scoreboard objectives add cushion.tmp dummy
 scoreboard objectives add cushion.config dummy
 #scoreboard players set #global cushion.timer 0
 scoreboard players set #100 cushion.tmp 100
+scoreboard players set #1000 cushion.tmp 1000
+scoreboard players set #2 cushion.tmp 2
+scoreboard players set #32 cushion.tmp 32
 scoreboard players set #64 cushion.tmp 64
 
 execute unless score #simple_support_detect cushion.config matches 0..1 run scoreboard players set #simple_support_detect cushion.config 0

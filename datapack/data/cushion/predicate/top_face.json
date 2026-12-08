@@ -1,0 +1,12 @@
+{
+    "condition": "value_check",
+    "value": {
+        "type": "score",
+        "target": {
+            "type": "fixed",
+            "name": "$raycast.hit_face"
+        },
+        "score": "bs.lambda"
+    },
+    "range": 1
+}

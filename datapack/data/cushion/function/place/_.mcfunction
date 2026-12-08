@@ -4,7 +4,7 @@ scoreboard players set #allow cushion.timer 0
 
 execute if block ~ ~ ~ #minecraft:cushion_uses_collision_shape align xz positioned ~0.5 ~ ~0.5 run return run execute as @n[type=item_display,tag=cushion.cushion,tag=cushion.init] run function cushion:place/post/offset_no
 
-execute unless score $raycast.hit_face bs.lambda matches 1 run return run function cushion:place/post/remove
+execute unless predicate cushion:top_face run return run function cushion:place/post/remove
 execute if block ~ ~ ~ fire align xz positioned ~0.5 ~ ~0.5 as @n[type=item_display,tag=cushion.cushion,tag=cushion.init] run return run function cushion:place/post/fire
 execute align xz positioned ~0.5 ~ ~0.5 if entity @n[type=interaction,tag=cushion.interact,distance=..0.01] run return run function cushion:place/post/remove
 
@@ -16,7 +16,7 @@ execute align xz positioned ~0.5 ~ ~0.5 if entity @n[type=interaction,tag=cushio
 
 #execute store result score #hit cushion.timer run data get storage bs:lambda raycast.hit_point[1] 16
 
-execute store result storage cushion:tmp pos.y double 0.0625 run data get storage bs:lambda raycast.hit_point[1] 16
+function cushion:place/align
 #tellraw @a ["lam: ",{storage:"cushion:tmp",nbt:"pos"}]
 
 #tp @p ~ ~ ~
