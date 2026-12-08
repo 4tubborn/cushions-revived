@@ -18,7 +18,7 @@
             "max_format": 107
           },
           {
-            "directory": "s_1.21.5-1.21.8",
+            "directory": "s_1.21.6-1.21.8",
             "formats": {
               "min_inclusive":71,
               "max_inclusive":81

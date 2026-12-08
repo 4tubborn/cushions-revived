@@ -23,4 +23,4 @@ def beet_default(ctx: Context):
     models.beet_default(ctx)
 
     if version == "1.21.2-1.21.4":
-        del ctx.data.overlays["s_since_26.2"], ctx.data.overlays["s_since_26.1"], ctx.data.overlays["s_1.21.5-1.21.8"]
+        del ctx.data.overlays["s_since_26.2"], ctx.data.overlays["s_since_26.1"], ctx.data.overlays["s_1.21.6-1.21.8"]

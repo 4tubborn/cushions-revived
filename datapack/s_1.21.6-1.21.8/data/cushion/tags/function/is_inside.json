@@ -1,0 +1,6 @@
+{
+    "values": [
+        "#bs.hitbox:is_entity_in_blocks_interaction"
+    ],
+    "replace": true
+}
