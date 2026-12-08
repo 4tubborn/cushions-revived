@@ -16,6 +16,24 @@
             },
             "min_format": 107,
             "max_format": 107
+          },
+          {
+            "directory": "s_1.21.5-1.21.8",
+            "formats": {
+              "min_inclusive":71,
+              "max_inclusive":81
+            },
+            "min_format": 71,
+            "max_format": 81
+          },
+          {
+            "directory": "s_since_26.1",
+            "formats": {
+              "min_inclusive":101,
+              "max_inclusive":107
+            },
+            "min_format": 101,
+            "max_format": 107
           }
         ]
     }
