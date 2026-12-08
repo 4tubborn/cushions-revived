@@ -16,12 +16,7 @@
     "beet.contrib.minify_json"
   ],
   "meta": {
-    "pack_version": "v0.4.0",
-    "render": {
-      "data_pack": {
-        "functions": ["*"]
-      }
-    }
+    "pack_version": "v0.4.0"
   },
   "output": "build"
 }
