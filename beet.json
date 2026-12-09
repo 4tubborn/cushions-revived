@@ -4,10 +4,11 @@
       "extend": ["beet.common.json"],
       "output": "build/1.21.6+",
       "data_pack": {
-        "zipped": false,
+        "zipped": true,
         "name": "Cushion Revived {{pack_version}}"
       },
       "resource_pack": {
+        "zipped": true,
         "name": "Cushion Revived RP {{pack_version}}"
       },
       "meta": {

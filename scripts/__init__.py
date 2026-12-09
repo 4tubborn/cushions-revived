@@ -1,4 +1,4 @@
-from beet import Context
+from beet import Context, PngFile
 
 COLORS = (
     "white", "orange", "magenta", "light_blue",
@@ -15,6 +15,10 @@ from .assets import models
 def beet_default(ctx: Context):
 
     version = ctx.meta["version"]
+
+    ctx.data.icon = PngFile(source_path=ctx.directory / "pack.png")
+    ctx.assets.icon = PngFile(source_path=ctx.directory / "pack.png")
+
     # data
     loot_table.beet_default(ctx, version)
     recipe.beet_default(ctx)
